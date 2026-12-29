@@ -1,0 +1,21 @@
+{
+  "ID": "buddy",
+  "Name": "دوست بنفش",
+  "English": "Buddy 2005",
+  "Kind": "style",
+  "Revision": 1,
+  "Targets": [
+    "forum",
+    "blog",
+    "messenger"
+  ],
+  "Requires": [],
+  "Files": [
+    "blog.css",
+    "style.css",
+    "theme.js",
+    "vazirmatn-arabic-wght-normal.woff2",
+    "vazirmatn-latin-wght-normal.woff2",
+    "vazirmatn-license.txt"
+  ]
+}
