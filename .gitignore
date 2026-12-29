@@ -1,0 +1,11 @@
+.env*
+*.key
+*.pem
+*.seed
+*.log
+*.broka
+release/
+node_modules/
+
+bin/
+__pycache__/

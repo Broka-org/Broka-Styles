@@ -1,0 +1,30 @@
+name: Verify styles
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: packages
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: Broka-org/Broka
+          ref: 69ac69d882eb617bfe071b774153ea661b776688
+          path: core
+          persist-credentials: false
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: core/go.mod
+          cache-dependency-path: core/go.sum
+      - run: |
+          set -euo pipefail
+          test "$(git -C core rev-parse HEAD)" = "$(cat packages/SDK.lock)"
+          mkdir -p packages/plugins
+          for f in packages/styles/*/*.js; do node --check "$f"; done
+          cd core
+          go run -mod=readonly ./cmd/broka-hub -mode check -packages ../packages
