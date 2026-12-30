@@ -3,15 +3,13 @@
   "Name": "پایانهٔ دایال‌آپ",
   "English": "Dial-up BBS",
   "Kind": "style",
-  "Revision": 1,
+  "Revision": 2,
   "Targets": [
     "forum",
-    "blog",
     "messenger"
   ],
   "Requires": [],
   "Files": [
-    "blog.css",
     "style.css",
     "theme.js",
     "vazirmatn-arabic-wght-normal.woff2",

@@ -384,8 +384,8 @@ html[data-layout=classic].light{--bg:#dbe4ec;--top:#fff;--panel:#fff;--line:#c6d
 .light[data-layout=classic] body{--accent:#174f82}
 [data-layout=classic] :is(header,.hero,.journal-title){background:linear-gradient(#315b83,#193955);color:white;border-bottom:3px solid #c9a75f;box-shadow:inset 0 1px #ffffff45}
 [data-layout=classic] header :is(.brand,.plain,nav>a:not(.btn),.signin,.journal-nav>a:not(.btn)){color:white}
-[data-layout=classic] :is(.wrap,.blog-wrap){max-width:1230px}
-[data-layout=classic] :is(.layout,main.blog-wrap){background:var(--panel);border:1px solid var(--rule);padding:16px;box-shadow:0 3px 9px #081e3320;margin-block:18px 26px}
+[data-layout=classic] .wrap{max-width:1230px}
+[data-layout=classic] .layout{background:var(--panel);border:1px solid var(--rule);padding:16px;box-shadow:0 3px 9px #081e3320;margin-block:18px 26px}
 [data-layout=classic] :is(.btn,.panel,.search,.pill,.plain,.hero,.story,textarea,select,input,.avatar,nav a,.reading img,.bubble){border-radius:4px}
 [data-layout=classic] .btn:not(.alt){background:linear-gradient(#3874a8,#235583);border:1px solid #194870;box-shadow:inset 0 1px #ffffff4a;color:white}
 [data-layout=classic] .btn:hover{filter:brightness(1.13)}
@@ -410,7 +410,7 @@ html[data-layout=classic].light{--bg:#dbe4ec;--top:#fff;--panel:#fff;--line:#c6d
 [data-layout=classic] .reading{max-width:730px;gap:20px}
 [data-layout=classic][lang=en] :is(h1,h2,h3,.brand,.reading .prose){font-family:Georgia,serif}
 @media(max-width:760px){
- [data-layout=classic] :is(.layout,main.blog-wrap){padding:9px;margin-top:12px}
+ [data-layout=classic] .layout{padding:9px;margin-top:12px}
  [data-layout=classic] .stories .story{display:block}
  [data-layout=classic] .stories .story img{min-height:0;height:auto;aspect-ratio:2.3}
  [data-layout=classic] .topic{padding:10px 7px;gap:7px}
@@ -419,6 +419,5 @@ html[data-layout=classic].light{--bg:#dbe4ec;--top:#fff;--panel:#fff;--line:#c6d
  [data-layout=classic] .journal-title{padding:14px}
 }
 [data-layout=classic] .hero::before,[data-layout=classic] .hero::after{display:none}
-[data-layout=classic] .journal #blog-theme{color:#fff}
 [data-layout=classic] .journal header nav a[aria-current]{color:#ffdf9d}
 [data-layout=classic] .tablinks .chosen:after{background:#bc904f}

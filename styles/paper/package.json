@@ -1,17 +1,15 @@
 {
   "ID": "paper",
   "Kind": "style",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "کاغذ",
   "English": "Paper",
   "Targets": [
     "forum",
-    "blog",
     "messenger"
   ],
   "Requires": [],
   "Files": [
-    "blog.css",
     "sky.webp",
     "style.css",
     "theme.js",

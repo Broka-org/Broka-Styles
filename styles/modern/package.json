@@ -1,17 +1,15 @@
 {
   "ID": "modern",
   "Kind": "style",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "امروزی",
   "English": "Modern",
   "Targets": [
     "forum",
-    "blog",
     "messenger"
   ],
   "Requires": [],
   "Files": [
-    "blog.css",
     "sky.webp",
     "style.css",
     "theme.js",

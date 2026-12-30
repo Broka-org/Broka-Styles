@@ -1,17 +1,15 @@
 {
   "ID": "classic",
   "Kind": "style",
-  "Revision": 1,
+  "Revision": 2,
   "Name": "کلاسیک",
   "English": "Classic",
   "Targets": [
     "forum",
-    "blog",
     "messenger"
   ],
   "Requires": [],
   "Files": [
-    "blog.css",
     "sky.webp",
     "style.css",
     "theme.js",
