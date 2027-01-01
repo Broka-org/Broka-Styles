@@ -1,12 +1,11 @@
 {
   "ID": "paper",
   "Kind": "style",
-  "Revision": 2,
+  "Revision": 3,
   "Name": "کاغذ",
   "English": "Paper",
   "Targets": [
-    "forum",
-    "messenger"
+    "forum"
   ],
   "Requires": [],
   "Files": [

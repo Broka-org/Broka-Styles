@@ -3,10 +3,9 @@
   "Name": "دوست بنفش",
   "English": "Buddy 2005",
   "Kind": "style",
-  "Revision": 2,
+  "Revision": 3,
   "Targets": [
-    "forum",
-    "messenger"
+    "forum"
   ],
   "Requires": [],
   "Files": [

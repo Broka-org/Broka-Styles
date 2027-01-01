@@ -3,10 +3,9 @@
   "Name": "انجمن ۱۳۸۱",
   "English": "Forum 2002",
   "Kind": "style",
-  "Revision": 2,
+  "Revision": 3,
   "Targets": [
-    "forum",
-    "messenger"
+    "forum"
   ],
   "Requires": [],
   "Files": [

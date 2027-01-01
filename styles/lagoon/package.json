@@ -1,12 +1,11 @@
 {
   "ID": "lagoon",
   "Kind": "style",
-  "Revision": 2,
+  "Revision": 3,
   "Name": "تالاب",
   "English": "Lagoon",
   "Targets": [
-    "forum",
-    "messenger"
+    "forum"
   ],
   "Requires": [],
   "Files": [

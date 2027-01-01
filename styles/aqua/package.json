@@ -3,10 +3,9 @@
   "Name": "پنجره‌های آبی",
   "English": "Aqua Windows",
   "Kind": "style",
-  "Revision": 2,
+  "Revision": 3,
   "Targets": [
-    "forum",
-    "messenger"
+    "forum"
   ],
   "Requires": [],
   "Files": [
